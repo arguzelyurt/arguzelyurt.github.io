@@ -20,9 +20,9 @@
 
 <article id="tr" lang="tr">
 <h1>Warabe: Kensei Yolu – Gizlilik Politikası</h1>
-<p class="date">Yürürlük tarihi: 30 Aralık 2026</p>
+<p class="date">Yürürlük tarihi: 31 Aralık 2026</p>
 
-<p>Bu metin, Warabe: Kensei Yolu mobil oyununda hangi bilgilerin işlendiğini anlatır. Kısaca: oyunun bize ait bir sunucusu yoktur; ilerlemen telefonunda saklanır ve bize gönderilmez. Reklam izlediğinde, satın alma yaptığında ya da hesabınla giriş yaptığında ilgili hizmeti Google veya Apple sağlar.</p>
+<p>Bu metin, Warabe: Kensei Yolu mobil oyununda hangi bilgilerin işlendiğini anlatır. Kısaca: giriş yapmazsan ilerlemen yalnızca telefonunda saklanır. Giriş yaparsan, telefon değiştirdiğinde kaybolmasın diye Google Firebase üzerindeki bulut kaydımıza da yazılır. Reklam izlediğinde, satın alma yaptığında ya da hesabınla giriş yaptığında ilgili hizmeti Google veya Apple sağlar.</p>
 
 <h2>1. Veri sorumlusu</h2>
 <p>Ali Rıza Güzelyurt<br>İletişim: <a href="mailto:arkagu.software@gmail.com">arkagu.software@gmail.com</a></p>
@@ -33,10 +33,13 @@
   <li><strong>Ayarlar:</strong> dil, ses ve titreşim tercihleri.</li>
   <li><strong>Teknik notlar:</strong> son hatalar ve akıcılık ölçümleri; oyundaki ekran adı, tarih ve saat ile birlikte tutulur.</li>
 </ul>
-<p>Bu bilgileri oyun bize göndermez. Telefonunun yedeklemesi açıksa Apple veya Google'ın yedekleme hizmeti bunları kendi yedeğine ekleyebilir.</p>
+<p>Ayarlar ve teknik notlar bize gönderilmez. Oyun kaydı yalnızca giriş yaparsan, 3. bölümde anlatıldığı gibi buluta yazılır. Telefonunun yedeklemesi açıksa Apple veya Google'ın yedekleme hizmeti bunları kendi yedeğine ekleyebilir.</p>
 
 <h2>3. Hesapla giriş (isteğe bağlı)</h2>
-<p>Oyunu giriş yapmadan oynayabilirsin. Apple ile giriş yaparsan, Apple'ın verdiği kullanıcı kimliği ve paylaşmayı seçtiğin ad yalnızca telefonunda saklanır. Google ile giriş, sunulduğu sürümlerde aynı biçimde çalışır; Google giriş sırasında e-posta adresi gibi hesap bilgilerini de işler, ancak oyun e-postanı kaydetmez.</p>
+<p>Oyunu giriş yapmadan oynayabilirsin. Apple ile giriş yaparsan, Apple'ın verdiği kullanıcı kimliği ve paylaşmayı seçtiğin ad telefonunda saklanır. Google ile giriş yaparsan, Google hesabının kullanıcı kimliği ve adı telefonunda saklanır; Google giriş sırasında e-posta adresini ve profil resmi bağlantını da iletir.</p>
+<p><strong>Bulut kaydı.</strong> Giriş yaptığında Google Firebase Authentication sana bir kullanıcı numarası verir. Oyun kaydın bu numarayla, Almanya'daki (Frankfurt) Google Cloud Firestore veritabanında saklanır. Oyundaki adın bulut kaydına yazılmaz. Firebase, girişi yürütmek için sağlayıcının verdiği kimliği, giriş tarihlerini ve IP adresini işler; Google ile girişte ad, e-posta adresi ve profil resmi bağlantısı da Firebase hesabında saklanır. Oyun Apple'dan e-posta istemez. E-postanı ekranda göstermeyiz, reklam ya da tanıtım için kullanmayız; Hesabı Sil bunları da siler. Ayrıntılar: <a target="_blank" rel="noopener" href="https://firebase.google.com/support/privacy">Firebase'de gizlilik ve güvenlik</a>.</p>
+<p><strong>Game Center.</strong> iPhone'unda Game Center açıksa oyun, sıralama puanlarını ve başarımlarını Apple'a gönderir. Takma adın ve puanların, Game Center ayarlarına göre başka oyunculara görünebilir. Bu verileri Apple kendi gizlilik politikasına göre işler; biz ayrı bir kopya tutmayız. Göndermek istemezsen telefonunun Ayarlar &gt; Game Center bölümünden kapatabilirsin.</p>
+<p><strong>Hatırlatmalar.</strong> İzin verirsen oyun telefonunda en fazla günde bir hatırlatma gösterir. Bunlar telefonunda hazırlanır, hiçbir sunucuya bilgi gönderilmez. Ayarlar'dan kapatabilirsin.</p>
 
 <h2>4. Reklamlar</h2>
 <p>Oyundaki reklamlar ödüllüdür ve yalnızca sen izlemeyi seçersen açılır. Reklamları Google AdMob sunar. Oyun, Google'dan kişiselleştirilmemiş reklam ister. Bu reklamlar geçmiş davranışına göre seçilmez; yine de Google şu bilgileri işleyebilir:</p>
@@ -50,7 +53,7 @@
 <p>Ayrıntılar: <a target="_blank" rel="noopener" href="https://policies.google.com/technologies/partner-sites">Google, hizmetlerini kullanan uygulamalardan gelen bilgileri nasıl kullanır?</a> · <a target="_blank" rel="noopener" href="https://policies.google.com/privacy">Google Gizlilik Politikası</a></p>
 
 <h2>5. Satın almalar</h2>
-<p>Satın almaları uygulama mağazası yürütür. Kart ve ödeme bilgilerini görmeyiz. Oyun yalnızca ürünü ve işlem numarasını alır, bunları telefonunda saklar. Mağaza bize satış raporları sunar; bu raporlarda adın veya ödeme bilgilerin yer almaz. Ayrıntılar: <a target="_blank" rel="noopener" href="https://www.apple.com/legal/privacy/">Apple Gizlilik Politikası</a>.</p>
+<p>Satın almaları uygulama mağazası yürütür. Kart ve ödeme bilgilerini görmeyiz. Oyun yalnızca ürünü ve işlem numarasını alır, bunları oyun kaydında saklar. Mağaza bize satış raporları sunar; bu raporlarda adın veya ödeme bilgilerin yer almaz. Ayrıntılar: <a target="_blank" rel="noopener" href="https://www.apple.com/legal/privacy/">Apple Gizlilik Politikası</a>.</p>
 
 <h2>6. Yapmadıklarımız</h2>
 <ul>
@@ -64,8 +67,9 @@
 
 <h2>8. Saklama süresi ve silme</h2>
 <ul>
-  <li>Ayarlar'daki <strong>Yeni Oyun</strong> ilerlemeni siler; giriş bilgin ve tercihlerin kalır.</li>
-  <li>Hesap penceresindeki <strong>Çıkış Yap</strong>, saklanan ad ve kullanıcı kimliğini siler.</li>
+  <li>Hesap penceresindeki <strong>Hesabı Sil</strong>, buluttaki oyun kaydını ve Firebase hesabını kalıcı olarak siler; telefondaki ilerlemen durur.</li>
+  <li><strong>Çıkış Yap</strong>, telefonda saklanan ad ve kullanıcı kimliğini siler; buluttaki kayıt, aynı hesapla yeniden giriş yapabilmen için kalır.</li>
+  <li>Bulut kaydı, sen silene ya da silinmesini isteyene kadar saklanır. Oyunu kaldırmak buluttaki kaydı silmez.</li>
   <li>Oyunu telefonundan kaldırmak, oyunun telefondaki verilerini siler. Yedeklerdeki kopyaları telefonunun yedekleme ayarlarından silebilirsin.</li>
   <li>Apple hesabınla oyun arasındaki bağlantıyı, telefonunun Apple hesabı ayarlarındaki "Apple ile Giriş Yap" bölümünden kaldırabilirsin.</li>
 </ul>
@@ -75,7 +79,7 @@
 <p>Verdiğin onayı istediğin an <strong>Ayarlar</strong> ekranındaki <strong>Reklam Onayı</strong> düğmesinden değiştirebilir ya da geri çekebilirsin; ilerlemen silinmez. Bulunduğun bölgede onay gerekmiyorsa düğme bunu söyler. Onayını geri çekmen, daha önce yapılan işlemleri hukuka aykırı hâle getirmez.</p>
 
 <h2>10. Hakların</h2>
-<p>Bulunduğun yerdeki yasaya göre (örneğin KVKK veya GDPR) verilerine erişme, düzeltme, silme, işlemeyi kısıtlama ve itiraz etme hakların olabilir. Bunun için yukarıdaki adrese yazabilirsin. Oyun kaydın bizde bulunmadığı için ona telefonundan sen erişir ve silersin. Yetkili veri koruma kurumuna şikâyette bulunma hakkın da vardır; Türkiye'de bu kurum Kişisel Verileri Koruma Kurumu'dur.</p>
+<p>Bulunduğun yerdeki yasaya göre (örneğin KVKK veya GDPR) verilerine erişme, düzeltme, silme, işlemeyi kısıtlama ve itiraz etme hakların olabilir. Bunun için yukarıdaki adrese yazabilirsin. Giriş yapmadıysan oyun kaydın bizde bulunmaz; ona telefonundan sen erişir ve silersin. Yetkili veri koruma kurumuna şikâyette bulunma hakkın da vardır; Türkiye'de bu kurum Kişisel Verileri Koruma Kurumu'dur.</p>
 
 <h2>11. Çocuklar</h2>
 <p>Oyun 13 yaşından küçük çocuklara yönelik değildir ve onlardan bilerek kişisel veri toplamayız. Ülkendeki dijital onay yaşının altındaysan, giriş yapmadan veya reklamlara onay vermeden önce ebeveyninden izin almalısın. Bir çocuğun bilgilerinin işlendiğini düşünüyorsan bize yaz.</p>
@@ -94,9 +98,9 @@
 
 <article id="en" lang="en">
 <h1>Warabe: Road to Kensei – Privacy Policy</h1>
-<p class="date">Effective date: December 30, 2026</p>
+<p class="date">Effective date: December 31, 2026</p>
 
-<p>This policy explains what information is processed in the Warabe: Road to Kensei mobile game. In short: the game has no server of ours; your progress is stored on your phone and is not sent to us. When you watch an ad, make a purchase or sign in, Google or Apple provides that service.</p>
+<p>This policy explains what information is processed in the Warabe: Road to Kensei mobile game. In short: if you do not sign in, your progress is stored only on your phone. If you sign in, it is also written to our cloud save on Google Firebase so that it is not lost when you change phones. When you watch an ad, make a purchase or sign in, Google or Apple provides that service.</p>
 
 <h2>1. Data controller</h2>
 <p>Ali Rıza Güzelyurt<br>Contact: <a href="mailto:arkagu.software@gmail.com">arkagu.software@gmail.com</a></p>
@@ -107,10 +111,13 @@
   <li><strong>Settings:</strong> language, sound and vibration preferences.</li>
   <li><strong>Technical notes:</strong> recent errors and smoothness measurements, kept with the name of the game screen, date and time.</li>
 </ul>
-<p>The game does not send this information to us. If backups are turned on, Apple's or Google's backup service may include it in your backup.</p>
+<p>Settings and technical notes are not sent to us. The game save is written to the cloud only if you sign in, as described in section 3. If backups are turned on, Apple's or Google's backup service may include it in your backup.</p>
 
 <h2>3. Signing in (optional)</h2>
-<p>You can play without signing in. If you sign in with Apple, the user identifier provided by Apple and the name you choose to share are stored only on your phone. Google sign-in works the same way in versions that offer it; Google also processes account details such as your email address during sign-in, but the game does not save your email.</p>
+<p>You can play without signing in. If you sign in with Apple, the user identifier provided by Apple and the name you choose to share are stored on your phone. If you sign in with Google, your Google user identifier and name are stored on your phone; during sign-in Google also passes on your email address and a link to your profile picture.</p>
+<p><strong>Cloud save.</strong> When you sign in, Google Firebase Authentication gives you a user number. Your game save is stored under that number in a Google Cloud Firestore database in Germany (Frankfurt). The name shown in the game is not written to the cloud save. To run sign-in, Firebase processes the identifier given by the provider, sign-in dates and your IP address; with Google sign-in, your name, email address and profile picture link are also kept in the Firebase account. The game does not ask Apple for your email. We do not show your email on screen or use it for ads or marketing; Delete Account removes these as well. Details: <a target="_blank" rel="noopener" href="https://firebase.google.com/support/privacy">Privacy and Security in Firebase</a>.</p>
+<p><strong>Game Center.</strong> If Game Center is on, the game sends your leaderboard scores and achievements to Apple. Your nickname and scores may be visible to other players, depending on your Game Center settings. Apple processes this data under its own privacy policy; we keep no separate copy. To stop this, turn Game Center off in your phone's Settings.</p>
+<p><strong>Reminders.</strong> If you allow them, the game shows at most one reminder a day. They are prepared on your phone and nothing is sent to a server. You can turn them off in Settings.</p>
 
 <h2>4. Ads</h2>
 <p>Ads in the game are rewarded and open only when you choose to watch one. They are provided by Google AdMob. The game requests non-personalised ads from Google. These are not chosen based on your past behaviour, but Google may still process:</p>
@@ -124,7 +131,7 @@
 <p>Details: <a target="_blank" rel="noopener" href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a> · <a target="_blank" rel="noopener" href="https://policies.google.com/privacy">Google Privacy Policy</a></p>
 
 <h2>5. Purchases</h2>
-<p>Purchases are handled by the app store. We do not see your card or payment details. The game receives only the product and the transaction number, and stores them on your phone. The store provides us with sales reports, which do not contain your name or payment details. Details: <a target="_blank" rel="noopener" href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a>.</p>
+<p>Purchases are handled by the app store. We do not see your card or payment details. The game receives only the product and the transaction number, and stores them in the game save. The store provides us with sales reports, which do not contain your name or payment details. Details: <a target="_blank" rel="noopener" href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a>.</p>
 
 <h2>6. What we do not do</h2>
 <ul>
@@ -138,8 +145,9 @@
 
 <h2>8. Retention and deletion</h2>
 <ul>
-  <li><strong>New Game</strong> in Settings deletes your progress; your sign-in and preferences remain.</li>
-  <li><strong>Sign Out</strong> in the account window deletes the stored name and user identifier.</li>
+  <li><strong>Delete Account</strong> in the account window permanently deletes the cloud save and the Firebase account; your progress on the phone stays.</li>
+  <li><strong>Sign Out</strong> deletes the name and user identifier stored on the phone; the cloud save stays so that you can sign in again with the same account.</li>
+  <li>The cloud save is kept until you delete it or ask us to. Removing the game does not delete it.</li>
   <li>Removing the game from your phone deletes the game's data on the phone. You can delete backup copies in your phone's backup settings.</li>
   <li>You can remove the link between your Apple account and the game under "Sign in with Apple" in your phone's Apple account settings.</li>
 </ul>
@@ -149,7 +157,7 @@
 <p>You can change or withdraw your consent at any time with the <strong>Ad Consent</strong> button on the <strong>Settings</strong> screen; your progress is kept. If consent is not required where you live, the button tells you so. Withdrawal does not make earlier processing unlawful.</p>
 
 <h2>10. Your rights</h2>
-<p>Depending on the law where you live (for example the GDPR or Türkiye's KVKK), you may have the right to access, correct or delete your data, and to restrict or object to its processing. To use these rights, write to the address above. We do not hold your game save, so you access and delete it on your own phone. You also have the right to complain to your data protection authority.</p>
+<p>Depending on the law where you live (for example the GDPR or Türkiye's KVKK), you may have the right to access, correct or delete your data, and to restrict or object to its processing. To use these rights, write to the address above. If you have not signed in, we do not hold your game save; you access and delete it on your own phone. You also have the right to complain to your data protection authority.</p>
 
 <h2>11. Children</h2>
 <p>The game is not directed at children under 13 and we do not knowingly collect personal data from them. If you are below the age of digital consent in your country, ask a parent before signing in or consenting to ads. If you believe a child's information has been processed, write to us.</p>
